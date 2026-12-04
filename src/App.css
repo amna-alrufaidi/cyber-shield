@@ -846,3 +846,34 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+/* =========================================
+   MOBILE DASHBOARD ORDER
+========================================= */
+
+@media (max-width: 600px) {
+
+  .main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  /* 1. Central 3D Core + Controls */
+  .center-stage {
+    order: 0;
+    width: 100%;
+    min-height: 420px;
+  }
+
+  /* 2. Network Overview */
+  .left-panel {
+    order: 1;
+    width: 100%;
+  }
+
+  /* 3. Security Analytics */
+  .right-panel {
+    order: 2;
+    width: 100%;
+  }
+}
