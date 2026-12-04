@@ -1,8 +1,8 @@
+
 import ShieldEffect from '../simulation/ShieldEffect'
 import AttackWave from '../simulation/AttackWave'
 import { Canvas } from '@react-three/fiber'
 import {
-  OrbitControls,
   Stars,
   Float,
   Sparkles,
@@ -18,11 +18,9 @@ import CyberCore from './CyberCore'
 function Environment() {
   return (
     <>
-      {/* Deep space background */}
       <color attach="background" args={['#020611']} />
       <fog attach="fog" args={['#020611', 9, 22]} />
 
-      {/* Cinematic lighting */}
       <ambientLight intensity={0.35} color="#5577ff" />
 
       <pointLight
@@ -46,7 +44,6 @@ function Environment() {
         distance={10}
       />
 
-      {/* Deep space stars */}
       <Stars
         radius={90}
         depth={55}
@@ -57,7 +54,6 @@ function Environment() {
         speed={0.5}
       />
 
-      {/* Floating energy particles */}
       <Float
         speed={1.5}
         rotationIntensity={0.15}
@@ -73,7 +69,6 @@ function Environment() {
         />
       </Float>
 
-      {/* Digital floor grid */}
       <gridHelper
         args={[40, 40, '#123d72', '#08152d']}
         position={[0, -2.8, 0]}
@@ -82,7 +77,7 @@ function Environment() {
   )
 }
 
-export default function Scene({ attackTrigger = 0 }){
+export default function Scene({ attackTrigger = 0 }) {
   return (
     <div className="scene-canvas">
       <Canvas
@@ -105,19 +100,6 @@ export default function Scene({ attackTrigger = 0 }){
           <AttackWave trigger={attackTrigger} />
           <ShieldEffect trigger={attackTrigger} />
 
-          {/* Interactive camera */}
-          <OrbitControls
-            enablePan={false}
-            enableZoom={true}
-            minDistance={4}
-            maxDistance={11}
-            autoRotate
-            autoRotateSpeed={0.35}
-            enableDamping
-            dampingFactor={0.05}
-          />
-
-          {/* Cinematic post processing */}
           <EffectComposer multisampling={0}>
             <Bloom
               intensity={1.5}
