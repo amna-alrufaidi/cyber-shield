@@ -477,3 +477,95 @@
     transition: none;
   }
 }
+/* =========================================
+   RESPONSIVE IMPROVEMENTS
+========================================= */
+
+/* Laptop */
+@media (min-width: 1051px) {
+  .analytics-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .analytics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Tablet */
+@media (max-width: 1050px) {
+  .analytics-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .analytics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+  .analytics-page {
+    padding: 14px;
+  }
+
+  .analytics-cards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .analytics-card {
+    min-height: 105px;
+  }
+
+  .analytics-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .analytics-panel {
+    width: 100%;
+    min-width: 0;
+    padding: 13px;
+  }
+
+  .analytics-page .panel-heading {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .analytics-page .panel-heading h2 {
+    font-size: 14px;
+  }
+
+  .analytics-page .panel-tag {
+    font-size: 7px;
+  }
+
+  .analytics-panel .recharts-responsive-container {
+    max-width: 100%;
+  }
+
+  .severity-legend {
+    gap: 9px;
+    font-size: 8px;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+  .analytics-page {
+    padding: 10px;
+  }
+
+  .analytics-header h1 {
+    font-size: 24px;
+  }
+
+  .analytics-card {
+    padding: 12px;
+  }
+
+  .analytics-card strong {
+    font-size: 23px;
+  }
+}
