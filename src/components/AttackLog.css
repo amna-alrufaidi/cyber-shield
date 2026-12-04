@@ -343,3 +343,74 @@
     transition: none !important;
   }
 }
+/* ========================================
+   RESPONSIVE ATTACK LOG IMPROVEMENTS
+======================================== */
+
+/* Keep horizontal scrolling inside the table */
+.attack-log-table {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+
+/* Keep table columns readable */
+.attack-log-row {
+  min-width: 590px;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+  .attack-log-panel {
+    width: 100%;
+  }
+
+  .attack-log-section-title {
+    gap: 8px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .attack-log-header {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .attack-log-section-title {
+    font-size: 8px;
+  }
+
+  .attack-log-section-title small {
+    margin-left: auto;
+  }
+
+  .attack-log-row {
+    min-width: 590px;
+    font-size: 10px;
+  }
+
+  .attack-log-footer {
+    gap: 8px;
+    line-height: 1.6;
+  }
+}
+
+/* Small phones */
+@media (max-width: 380px) {
+  .attack-log-panel {
+    padding: 11px;
+  }
+
+  .attack-log-section {
+    padding: 9px;
+  }
+
+  .attack-log-header h2 {
+    font-size: 15px;
+  }
+}
