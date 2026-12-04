@@ -1,0 +1,27 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #020611;
+  overflow-x: hidden;
+}
+
+button {
+  font: inherit;
+}
+
+::selection {
+  background: #25cfff;
+  color: #020611;
+}
