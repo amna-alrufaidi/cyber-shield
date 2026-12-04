@@ -1,149 +1,96 @@
-CYBER SHIELD
+#  CYBER SHIELD
+### 3D Cybersecurity Monitoring & Attack Simulation Platform
 
-3D Cybersecurity Monitoring and Attack Simulation Platform
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Launch%20Project-00D9FF?style=for-the-badge)](https://cyber-shield-pi-seven.vercel.app/)
+[![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=flat&logo=vite&logoColor=white)](https://vite.dev/)
+[![Three.js](https://img.shields.io/badge/Three.js-3D%20Visualization-black?style=flat&logo=threedotjs)](https://threejs.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?style=flat&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 
-1. Project Overview
+**CYBER SHIELD** is an interactive cybersecurity dashboard designed to demonstrate security monitoring concepts through 3D visualization, simulated cyberattacks, and local Windows event log integration.
 
-CYBER SHIELD is a web-based cybersecurity monitoring and attack simulation platform designed to provide an interactive environment for visualizing security events, monitoring simulated network threats, and analyzing attack activities through a centralized dashboard.
+The platform combines a modern web interface with a dynamic 3D security environment, providing an interactive way to explore network indicators, threat simulations, security events, and analytical reports.
 
-The platform combines a modern user interface with interactive 3D visualization to represent a digital security environment. It provides users with an overview of system status, network indicators, simulated attacks, security event logs, and analytical reports.
+---
 
-The project also incorporates a local Windows Event Log integration component, allowing the application to retrieve and display selected system events through a Node.js backend and PowerShell commands.
+##  Live Demo
 
-2. Project Objectives
+**Explore the deployed application:**
 
-The main objectives of CYBER SHIELD are:
+[ Launch CYBER SHIELD](https://cyber-shield-pi-seven.vercel.app/)
 
-Develop an interactive cybersecurity monitoring dashboard.
+**Source Code:**
 
-Visualize cybersecurity concepts through 3D graphics and dynamic interface elements.
+[ View GitHub Repository](https://github.com/amna-alrufaidi/cyber-shield)
 
-Simulate different types of cyberattacks for demonstration and educational purposes.
+---
 
-Classify simulated attacks according to severity levels.
+##  Key Features
 
-Display security events in an organized event log.
+### 1. Interactive Security Dashboard
+- Central 3D cybersecurity visualization.
+- Network overview and system status indicators.
+- Security level and protection indicators.
+- Interactive dashboard controls.
 
-Provide analytical insights and visual reports about simulated attack activities.
+### 2. Attack Simulation
+Simulates different cybersecurity threat scenarios, including:
+- DDoS
+- SQL Injection
+- Phishing
+- Brute Force
+- Port Scanning
 
-Demonstrate the integration between a React frontend and a local Node.js backend for retrieving Windows system events.
+Users can trigger simulated attacks and observe the dashboard's response and activity logs.
 
-3. Key Features
+### 3. Security Analytics
+- Total event statistics.
+- Simulated attack statistics.
+- Threat severity classification.
+- Security event timeline.
+- Attack distribution charts.
+- Windows event level analysis.
 
-3.1 Interactive Security Dashboard
+### 4. Security Event Logging
+The platform separates two types of security information:
 
-The dashboard provides a centralized overview of the platform, including system status, network indicators, security level, simulated attack statistics, and the 3D visualization of the security environment.
+**Windows Event Logs**
+- Retrieves selected local Windows system events.
+- Uses a Node.js backend and PowerShell commands.
+- Displays event details, severity, source, and time.
 
-3.2 3D Cybersecurity Visualization
+**Simulated Attack Logs**
+- Records generated attack scenarios.
+- Displays attack type, severity, status, and timestamp.
 
-The platform uses Three.js-based 3D visualization to create an interactive representation of a digital security core. This visual component enhances the user experience and presents cybersecurity concepts in a dynamic way.
+### 5. Responsive Interface
+Designed to adapt to desktop, tablet, and mobile screen sizes while maintaining the cybersecurity dashboard experience.
 
-3.3 Cyberattack Simulation
+---
 
-The system supports the simulation of several cybersecurity attack scenarios:
+##  Technology Stack
 
-Distributed Denial of Service (DDoS) Simulation.
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, JavaScript |
+| Build Tool | Vite |
+| 3D Visualization | Three.js, React Three Fiber, React Three Drei |
+| 3D Effects | React Three Postprocessing |
+| Backend | Node.js |
+| System Integration | PowerShell, Windows Event Logs |
+| Charts | Recharts |
+| Icons | Lucide React |
+| Styling | CSS |
+| Deployment | Vercel |
+| Version Control | Git & GitHub |
 
-SQL Injection Simulation.
+---
 
-Phishing Simulation.
+##  Project Architecture
 
-Brute Force Simulation.
+The application is organized into separate frontend, backend, visualization, and simulation components.
 
-Port Scanning Simulation.
-
-Each simulated attack is recorded with relevant information, including its attack type, severity level, timestamp, and simulation status.
-
-3.4 Security Event Logging
-
-The platform provides a dedicated security event log that separates real Windows system events retrieved through the local integration component from simulated attack records.
-
-This separation helps distinguish operating system events from activities generated by the simulation environment.
-
-3.5 Analytics and Reporting
-
-The Analytics section presents security-related statistics through visual charts and summarized indicators, including:
-
-Total recorded events.
-
-Windows system event counts.
-
-Simulated attack counts.
-
-Critical, high, and medium severity classifications.
-
-Security event timeline.
-
-Attack distribution by category.
-
-4. Technology Stack
-
-Technology
-
-Purpose
-
-React.js
-
-Frontend development and component-based interface
-
-Vite
-
-Development server and build tooling
-
-JavaScript
-
-Application logic and interactivity
-
-Three.js
-
-3D visualization
-
-React Three Fiber
-
-Integration of 3D scenes with React
-
-Postprocessing
-
-Visual effects for 3D scenes
-
-CSS
-
-Interface styling and responsive layouts
-
-Node.js
-
-Local backend services
-
-PowerShell
-
-Retrieving Windows Event Log data
-
-Lucide React
-
-Interface icons
-
-5. System Architecture
-
-CYBER SHIELD follows a frontend and backend architecture.
-
-Frontend Layer: Developed using React and Vite. It manages the dashboard, 3D visualization, attack simulation interface, event logs, and analytics components.
-
-Backend Layer: Implemented using Node.js. It provides a local API endpoint for retrieving Windows system events.
-
-Windows Integration Layer: Uses PowerShell commands to access selected Windows Event Log records and make them available to the backend.
-
-Simulation Layer: Generates simulated cybersecurity attack records for visualization, classification, and analytical reporting.
-
-6. Implementation Notes
-
-The platform combines simulated cybersecurity activities with locally retrieved Windows system events.
-
-The attack scenarios are simulations intended for demonstration and educational purposes. Their displayed blocked statuses represent simulation results and do not indicate that the application operates as a production firewall or performs actual network-level threat prevention.
-
-Windows Event Log retrieval depends on the local backend service running on the Windows machine. Consequently, this integration is intended for local execution and is separate from the publicly hosted frontend.
-
-7. Project Structure
-
+```text
 CYBER-SHIELD/
 │
 ├── public/
@@ -153,66 +100,126 @@ CYBER-SHIELD/
 │   └── windowsLogs.js
 │
 ├── src/
+│   ├── assets/
+│   │
 │   ├── components/
+│   │   └── AttackLog.jsx
+│   │
 │   ├── pages/
+│   │   └── Analytics.jsx
+│   │
 │   ├── scene/
+│   │   ├── CyberCore.jsx
+│   │   └── Scene.jsx
+│   │
+│   ├── simulation/
+│   │   ├── AttackWave.jsx
+│   │   └── ShieldEffect.jsx
+│   │
 │   ├── App.jsx
 │   ├── App.css
-│   ├── index.css
 │   └── main.jsx
 │
 ├── index.html
 ├── package.json
-├── package-lock.json
-├── vite.config.js
 └── README.md
+```
 
-8. Installation and Execution
+---
 
-Prerequisites
+## ⚙️ Installation & Setup
 
-Node.js
+### Prerequisites
+- Node.js
+- npm
+- Windows operating system for local Windows Event Log integration
 
-npm
+### 1. Clone the Repository
 
-Windows operating system for the local Windows Event Log integration.
-
-Step 1: Clone the repository
-
+```bash
 git clone https://github.com/amna-alrufaidi/cyber-shield.git
+```
 
-Step 2: Navigate to the project directory
+### 2. Navigate to the Project
 
+```bash
 cd cyber-shield
+```
 
-Step 3: Install dependencies
+### 3. Install Dependencies
 
+```bash
 npm install
+```
 
-Step 4: Start the frontend development server
+### 4. Start the Frontend
 
+```bash
 npm run dev
+```
 
-Open the local URL displayed in the terminal to access the application.
+Open the local URL displayed in the terminal.
 
-Note: The Windows Event Log integration requires the local Node.js backend service to be configured and running separately.
+### 5. Windows Event Log Integration
 
-9. Future Enhancements
+The Windows Event Log integration requires the local Node.js backend and PowerShell environment.
 
-Potential future improvements include:
+Run the backend locally using the project's server entry point:
 
-Integrating additional operating system security event sources.
+```bash
+node server/server.js
+```
 
-Expanding the attack simulation scenarios.
+The backend provides local event data to the frontend during development.
 
-Improving analytics and historical event reporting.
+---
 
-Implementing user authentication and role-based access control.
+##  Important Notes
 
-Developing a secure hosted backend for centralized event collection.
+- Attack scenarios are simulations for demonstration and educational purposes.
+- The simulated attack counter does not represent real-world cyberattacks.
+- Windows Event Logs are retrieved from the local Windows environment when the backend is running.
+- The publicly deployed version does not access visitors' local Windows Event Logs.
+- CYBER SHIELD is a cybersecurity demonstration dashboard, not a production firewall or a real-time global threat detection system.
 
-Enhancing mobile and tablet responsiveness.
+---
 
-10. Conclusion
+##  Project Goals
 
-CYBER SHIELD demonstrates the application of modern web technologies in developing an interactive cybersecurity monitoring and simulation environment. By combining 3D visualization, attack simulation, event logging, and analytical reporting, the project provides a structured demonstration of cybersecurity monitoring concepts and frontend-backend integration.
+This project demonstrates practical experience in:
+
+- Building interactive React applications.
+- Developing 3D web experiences.
+- Integrating frontend and backend components.
+- Working with local system event data.
+- Visualizing security information through charts.
+- Designing responsive user interfaces.
+- Organizing and documenting a software project.
+
+---
+
+## 🔮 Future Improvements
+
+Potential future enhancements include:
+
+- Additional operating system event sources.
+- Expanded attack simulation scenarios.
+- Historical security event reporting.
+- Secure hosted backend for centralized event collection.
+- Enhanced mobile and tablet experience.
+
+---
+
+##  Developer
+
+**Amna Alrufaidi**
+
+Computer Science Graduate | Junior Software Developer
+
+- GitHub: [amna-alrufaidi](https://github.com/amna-alrufaidi)
+- LinkedIn: [Amna Alrufaidi](https://www.linkedin.com/in/amna-alrufaidi-a4061a443/)
+- Live Project: [CYBER SHIELD](https://cyber-shield-pi-seven.vercel.app/)
+
+---
+
+*Built with React, Node.js, Three.js, and a passion for software development and cybersecurity.*
